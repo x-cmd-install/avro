@@ -30,8 +30,8 @@ x install avro
 
 评分最低的几项:
 
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Signed-Releases** (-1/10) — no releases found
 
 ## 源代码
@@ -47,39 +47,22 @@ x install avro
 
 ## 流行度
 
-- **Star**: 3,316 · **Fork**: 1,798 · **开放 issue**: 0 · **贡献者**: 433
+- **Star**: 3,316 · **Fork**: 1,799 · **开放 issue**: 0 · **贡献者**: 434
 
 ## 累计统计
 
-- **发布数**: 23 · **已合并 PR**: 2984 · **开放 PR**: 225 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 5173
+- **发布数**: 23 · **已合并 PR**: 2985 · **开放 PR**: 226 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 5174
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 34 | 6 | 0 | 0 | 68 |
-| last60d | 2026-10-01 | 0 | 51 | 19 | 0 | 0 | 69 |
-| 90d | 2026-09-01 | 0 | 69 | 19 | 0 | 0 | 71 |
-| last180d | 2026-06-03 | 1 | 145 | 69 | 0 | 0 | 143 |
-| 360d | 2025-12-05 | 1 | 323 | 88 | 0 | 0 | 308 |
-| last720d | 2024-12-10 | 1 | 574 | 106 | 0 | 0 | 599 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/avro) 上共有 **204** 个发行版报告此项目。**26** 个 ✅ 已是最新上游版本，**173** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.12.1` | ⚠️ outdated |
-| Debian 14 | `1.12.1` | ⚠️ outdated |
-| Debian 13 | `1.12.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.12.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.11.1` | ⚠️ outdated |
-| Homebrew | `1.12.2` | ✅ latest |
-| Fedora rawhide | `1.12.0` | ⚠️ outdated |
-| Nix unstable | `1.12.2` | ✅ latest |
-| Alpine edge | `1.12.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.12.1` | ⚠️ outdated |
+| 30d | 2026-11-01 | 0 | 29 | 7 | 0 | 0 | 69 |
+| last60d | 2026-10-02 | 0 | 52 | 20 | 0 | 0 | 70 |
+| 90d | 2026-09-02 | 0 | 70 | 20 | 0 | 0 | 72 |
+| last180d | 2026-06-04 | 1 | 146 | 70 | 0 | 0 | 144 |
+| 360d | 2025-12-06 | 1 | 324 | 89 | 0 | 0 | 309 |
+| last720d | 2024-12-11 | 1 | 575 | 107 | 0 | 0 | 600 |
 
 ## 改进这些数据
 
@@ -90,4 +73,4 @@ avro 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:04:15Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:50:55Z._
