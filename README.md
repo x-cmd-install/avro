@@ -14,7 +14,7 @@ x install avro
 
 ## Code insight
 
-Total: **227,025** lines of code across **1179** files in the top 5 languages.
+Total: **227,026** lines of code across **1179** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `release-1.12.2` (2026-08-23)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 3,316 · **Forks**: 1,799 · **Open issues**: 0 · **Contributors**: 434
+- **Stars**: 3,316 · **Forks**: 1,800 · **Open issues**: 0 · **Contributors**: 434
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 2985 · **Open PRs**: 226 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5174
+- **Releases**: 23 · **Merged PRs**: 2986 · **Open PRs**: 225 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5175
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 29 | 7 | 0 | 0 | 69 |
-| last60d | 2026-10-02 | 0 | 52 | 20 | 0 | 0 | 70 |
-| 90d | 2026-09-02 | 0 | 70 | 20 | 0 | 0 | 72 |
-| last180d | 2026-06-04 | 1 | 146 | 70 | 0 | 0 | 144 |
-| 360d | 2025-12-06 | 1 | 324 | 89 | 0 | 0 | 309 |
-| last720d | 2024-12-11 | 1 | 575 | 107 | 0 | 0 | 600 |
+| 30d | 2026-11-02 | 0 | 29 | 7 | 0 | 0 | 70 |
+| last60d | 2026-10-03 | 0 | 52 | 20 | 0 | 0 | 71 |
+| 90d | 2026-09-03 | 0 | 70 | 20 | 0 | 0 | 73 |
+| last180d | 2026-06-05 | 1 | 146 | 70 | 0 | 0 | 145 |
+| 360d | 2025-12-07 | 1 | 320 | 89 | 0 | 0 | 310 |
+| last720d | 2024-12-12 | 1 | 576 | 106 | 0 | 0 | 601 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for avro lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:50:54Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:59:52Z._
