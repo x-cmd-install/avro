@@ -2,15 +2,15 @@ about:
   description: "Apache Avro is a data serialization system."
   license: Apache-2.0
   homepage: https://avro.apache.org/
-  head: d16ebe9
+  head: be1fc9e
   archived: false
   latestVersion: "release-1.12.2"
   latestRelease: "release-1.12.2"
   latestPrerelease: "release-1.10.0-rc2"
-  collectedAt: 2026-12-02T22:59:19Z
+  collectedAt: 2026-12-04T03:23:04Z
 timeline:
   created: 2009-05-21
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-08-23
   lastRelease: 2026-08-23
   lastPrerelease: 2020-07-01
@@ -45,63 +45,63 @@ language:
 totalBytes: 10158413
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 29
-    openPR: 7
-    closedIssue: 0
-    openIssue: 0
-    commit: 70
-  last60d:
-    since: 2026-10-03
-    release: 0
-    mergedPR: 52
-    openPR: 20
+    openPR: 6
     closedIssue: 0
     openIssue: 0
     commit: 71
-  last90d:
-    since: 2026-09-03
+  last60d:
+    since: 2026-10-05
     release: 0
-    mergedPR: 70
-    openPR: 20
+    mergedPR: 48
+    openPR: 18
     closedIssue: 0
     openIssue: 0
-    commit: 73
+    commit: 72
+  last90d:
+    since: 2026-09-05
+    release: 0
+    mergedPR: 71
+    openPR: 19
+    closedIssue: 0
+    openIssue: 0
+    commit: 74
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 1
-    mergedPR: 146
-    openPR: 70
+    mergedPR: 141
+    openPR: 69
     closedIssue: 0
     openIssue: 0
-    commit: 145
+    commit: 146
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 1
-    mergedPR: 320
-    openPR: 89
+    mergedPR: 321
+    openPR: 88
     closedIssue: 0
     openIssue: 0
-    commit: 310
+    commit: 311
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 1
-    mergedPR: 576
-    openPR: 106
+    mergedPR: 577
+    openPR: 104
     closedIssue: 0
     openIssue: 0
-    commit: 601
+    commit: 602
 total:
   release: 23
-  mergedPR: 2986
-  openPR: 225
+  mergedPR: 2987
+  openPR: 223
   closedIssue: 0
   openIssue: 0
-  commit: 5175
+  commit: 5176
 ---
 path: /home/runner/.x-repo/github.com/apache/avro
-collectedAt: 2026-12-02T22:59:31Z
+collectedAt: 2026-12-04T03:23:33Z
 loc:
   Java:
     code: 98433
