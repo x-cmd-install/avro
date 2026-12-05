@@ -1,33 +1,17 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.1
-  origversion: 1.12.1+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: avro-java
-  binnames:
-    - libavro-java
-    - libavro-compiler-java
-    - libavro-maven-plugin-java
-  visiblename: avro-java
+- repo: homebrew
+  srcname: avro-c
+  visiblename: avro-c
   version: 1.12.2
-  origversion: 1.12.2-1
+  origversion: null
   status: newest
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-  categories:
-    - misc
+  summary: Data serialization system
+- repo: homebrew
+  srcname: avro-cpp
+  visiblename: avro-cpp
+  version: 1.12.2
+  origversion: null
+  status: newest
+  summary: Data serialization system
 - repo: homebrew
   srcname: avro-tools
   visiblename: avro-tools
@@ -74,20 +58,6 @@
     - llnu@protonmail.ch
   licenses:
     - Apache-2.0
-- repo: kali_rolling
-  subrepo: main
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.1
-  origversion: 1.12.1+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
-  categories:
-    - misc
 - repo: alpine_3_23
   subrepo: community
   srcname: avro
@@ -292,20 +262,36 @@
     - Apache-2.0
 - repo: debian_14
   subrepo: forky/main
-  srcname: python-avro
+  srcname: avro-java
   binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.1
-  origversion: 1.12.1+dfsg-1
-  status: outdated
+    - libavro-java
+    - libavro-compiler-java
+    - libavro-maven-plugin-java
+  visiblename: avro-java
+  version: 1.12.2
+  origversion: 1.12.2-1
+  status: newest
   maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
   categories:
     - misc
 - repo: debian_14
   subrepo: forky/main
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.12.1
+  origversion: 1.12.1+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - afif@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
   srcname: avro-java
   binnames:
     - libavro-java
@@ -334,8 +320,8 @@
     - afif@debian.org
   categories:
     - misc
-- repo: debian_unstable
-  subrepo: sid/main
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: avro-java
   binnames:
     - libavro-java
@@ -348,6 +334,20 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.12.1
+  origversion: 1.12.1+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - afif@debian.org
   categories:
     - misc
 - repo: freebsd
@@ -431,20 +431,6 @@
   origversion: null
   status: outdated
   summary: Data serialization system
-- repo: homebrew
-  srcname: avro-c
-  visiblename: avro-c
-  version: 1.12.2
-  origversion: null
-  status: newest
-  summary: Data serialization system
-- repo: homebrew
-  srcname: avro-cpp
-  visiblename: avro-cpp
-  version: 1.12.2
-  origversion: null
-  status: newest
-  summary: Data serialization system
 - repo: kali_rolling
   subrepo: main
   srcname: avro-java
@@ -459,6 +445,20 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
+  categories:
+    - misc
+- repo: kali_rolling
+  subrepo: main
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.12.1
+  origversion: 1.12.1+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - afif@debian.org
   categories:
     - misc
 - repo: liguros_develop
@@ -503,17 +503,6 @@
   categories:
     - python
 - repo: nix_stable_25_11
-  srcname: avro-c
-  visiblename: avro-c
-  version: 1.12.1
-  origversion: null
-  status: outdated
-  summary: C library which implements parts of the Avro Specification
-  maintainers:
-    - lblasc@znode.net
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
   srcname: python313Packages.avro
   visiblename: python3.13-avro
   version: 1.12.1
@@ -539,20 +528,7 @@
     - Apache-2.0
   categories:
     - python312Packages
-- repo: nix_stable_26_05
-  srcname: python313Packages.avro
-  visiblename: avro
-  version: 1.12.1
-  origversion: null
-  status: outdated
-  summary: Python serialization and RPC framework
-  maintainers:
-    - zimbatm@zimbatm.com
-  licenses:
-    - Apache-2.0
-  categories:
-    - python313Packages
-- repo: nix_stable_26_05
+- repo: nix_stable_25_11
   srcname: avro-c
   visiblename: avro-c
   version: 1.12.1
@@ -576,7 +552,31 @@
     - Apache-2.0
   categories:
     - python314Packages
-- repo: nix_unstable
+- repo: nix_stable_26_05
+  srcname: avro-c
+  visiblename: avro-c
+  version: 1.12.1
+  origversion: null
+  status: outdated
+  summary: C library which implements parts of the Avro Specification
+  maintainers:
+    - lblasc@znode.net
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_05
+  srcname: python313Packages.avro
+  visiblename: avro
+  version: 1.12.1
+  origversion: null
+  status: outdated
+  summary: Python serialization and RPC framework
+  maintainers:
+    - zimbatm@zimbatm.com
+  licenses:
+    - Apache-2.0
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
   srcname: python313Packages.avro
   visiblename: avro
   version: 1.12.2
@@ -589,6 +589,53 @@
     - Apache-2.0
   categories:
     - python313Packages
+- repo: nix_stable_26_11
+  srcname: python314Packages.avro
+  visiblename: avro
+  version: 1.12.2
+  origversion: null
+  status: newest
+  summary: Python serialization and RPC framework
+  maintainers:
+    - zimbatm@zimbatm.com
+  licenses:
+    - Apache-2.0
+  categories:
+    - python314Packages
+- repo: nix_stable_26_11
+  srcname: avro-c
+  visiblename: avro-c
+  version: 1.12.2
+  origversion: null
+  status: newest
+  summary: C library which implements parts of the Avro Specification
+  maintainers:
+    - lblasc@znode.net
+    - smancill@smancill.dev
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: avro-cpp
+  visiblename: avro-c++
+  version: 1.12.2
+  origversion: null
+  status: newest
+  summary: C++ library which implements parts of the Avro Specification
+  maintainers:
+    - smancill@smancill.dev
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: avro-tools
+  visiblename: avro-tools
+  version: 1.12.2
+  origversion: null
+  status: newest
+  summary: Avro command-line tools and utilities
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: avro-c
   visiblename: avro-c
@@ -636,6 +683,19 @@
     - Apache-2.0
   categories:
     - python314Packages
+- repo: nix_unstable
+  srcname: python313Packages.avro
+  visiblename: avro
+  version: 1.12.2
+  origversion: null
+  status: newest
+  summary: Python serialization and RPC framework
+  maintainers:
+    - zimbatm@zimbatm.com
+  licenses:
+    - Apache-2.0
+  categories:
+    - python313Packages
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: python-avro
@@ -661,6 +721,20 @@
   summary: Avro is a serialization and RPC framework.
 - repo: raspbian_testing
   subrepo: main
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.12.1
+  origversion: 1.12.1+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - afif@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
   srcname: avro-java
   binnames:
     - libavro-java
@@ -673,20 +747,6 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.1
-  origversion: 1.12.1+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
   categories:
     - misc
 - repo: ravenports
@@ -746,20 +806,6 @@
     - universe/misc
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.1
-  origversion: 1.12.1+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
   srcname: avro-java
   binnames:
     - libavro-java
@@ -772,6 +818,20 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.12.1
+  origversion: 1.12.1+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - afif@debian.org
   categories:
     - universe/misc
 - repo: vcpkg
@@ -819,22 +879,40 @@
   summary: Data serialization system
   categories:
     - Libs
-- repo: alpine_3_19
-  subrepo: community
-  srcname: avro
-  binname: libavrocpp
-  visiblename: libavrocpp
-  version: 1.11.3
-  origversion: 1.11.3-r0
+- repo: parrot
+  subrepo: parrot/main
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.12.0
+  origversion: 1.12.0+dfsg-1
   status: outdated
-  summary: Avro, a data serialization system (C++ library)
   maintainers:
-    - llnu@protonmail.ch
-  licenses:
-    - Apache-2.0
+    - team+python@tracker.debian.org
+    - afif@debian.org
+  categories:
+    - misc
   vulnerable: true
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: parrot
+  subrepo: parrot/main
+  srcname: avro-java
+  binnames:
+    - libavro-java
+    - libavro-compiler-java
+    - libavro-maven-plugin-java
+  visiblename: avro-java
+  version: 1.8.2
+  origversion: 1.8.2-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: avro-c
   binnames:
     - libavro-dev
@@ -849,104 +927,6 @@
     - harry@debian.org
   categories:
     - misc
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: community
-  srcname: avro
-  binname: avro
-  visiblename: avro
-  version: 1.11.1
-  origversion: 1.11.1-r5
-  status: outdated
-  summary: Avro, a data serialization system
-  maintainers:
-    - llnu@protonmail.ch
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: community
-  srcname: avro
-  binname: avro-dev
-  visiblename: avro-dev
-  version: 1.11.1
-  origversion: 1.11.1-r5
-  status: outdated
-  summary: Avro, a data serialization system (development files)
-  maintainers:
-    - llnu@protonmail.ch
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: community
-  srcname: avro
-  binname: libavro
-  visiblename: libavro
-  version: 1.11.1
-  origversion: 1.11.1-r5
-  status: outdated
-  summary: Avro, a data serialization system (C library)
-  maintainers:
-    - llnu@protonmail.ch
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: community
-  srcname: avro
-  binname: libavrocpp
-  visiblename: libavrocpp
-  version: 1.11.1
-  origversion: 1.11.1-r5
-  status: outdated
-  summary: Avro, a data serialization system (C++ library)
-  maintainers:
-    - llnu@protonmail.ch
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: community
-  srcname: avro
-  binname: avro
-  visiblename: avro
-  version: 1.11.3
-  origversion: 1.11.3-r0
-  status: outdated
-  summary: Avro, a data serialization system
-  maintainers:
-    - llnu@protonmail.ch
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: community
-  srcname: avro
-  binname: avro-dev
-  visiblename: avro-dev
-  version: 1.11.3
-  origversion: 1.11.3-r0
-  status: outdated
-  summary: Avro, a data serialization system (development files)
-  maintainers:
-    - llnu@protonmail.ch
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: community
-  srcname: avro
-  binname: libavro
-  visiblename: libavro
-  version: 1.11.3
-  origversion: 1.11.3-r0
-  status: outdated
-  summary: Avro, a data serialization system (C library)
-  maintainers:
-    - llnu@protonmail.ch
-  licenses:
-    - Apache-2.0
   vulnerable: true
 - repo: parrot
   subrepo: parrot-updates/main
@@ -963,6 +943,217 @@
   categories:
     - misc
   vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: avro-java
+  binnames:
+    - libavro-java
+    - libavro-compiler-java
+    - libavro-maven-plugin-java
+  visiblename: avro-java
+  version: 1.8.2
+  origversion: 1.8.2-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: avro-c
+  binnames:
+    - avro-bin
+    - libavro-dev
+    - libavro23
+  visiblename: avro-c
+  version: 1.9.0
+  origversion: 1.9.0-1
+  status: outdated
+  maintainers:
+    - edmonds@debian.org
+  categories:
+    - utils
+  vulnerable: true
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: avro-java
+  binnames:
+    - libavro-compiler-java
+    - libavro-java
+    - libavro-maven-plugin-java
+  visiblename: avro-java
+  version: 1.8.2
+  origversion: 1.8.2-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+  categories:
+    - java
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: avro-java
+  binnames:
+    - libavro-compiler-java
+    - libavro-java
+    - libavro-maven-plugin-java
+  visiblename: avro-java
+  version: 1.8.2
+  origversion: 1.8.2-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+  categories:
+    - java
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.10.1
+  origversion: 1.10.1+dfsg-1
+  status: outdated
+  maintainers:
+    - debian-med-packaging@lists.alioth.debian.org
+    - afif@debian.org
+  categories:
+    - python
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: avro
+  binname: avro
+  visiblename: avro
+  version: 1.11.1
+  origversion: 1.11.1-r5
+  status: outdated
+  summary: Avro, a data serialization system
+  maintainers:
+    - llnu@protonmail.ch
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: avro
+  binname: avro-dev
+  visiblename: avro-dev
+  version: 1.11.1
+  origversion: 1.11.1-r5
+  status: outdated
+  summary: Avro, a data serialization system (development files)
+  maintainers:
+    - llnu@protonmail.ch
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: avro
+  binname: libavro
+  visiblename: libavro
+  version: 1.11.1
+  origversion: 1.11.1-r5
+  status: outdated
+  summary: Avro, a data serialization system (C library)
+  maintainers:
+    - llnu@protonmail.ch
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: avro
+  binname: libavrocpp
+  visiblename: libavrocpp
+  version: 1.11.1
+  origversion: 1.11.1-r5
+  status: outdated
+  summary: Avro, a data serialization system (C++ library)
+  maintainers:
+    - llnu@protonmail.ch
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: community
+  srcname: avro
+  binname: avro
+  visiblename: avro
+  version: 1.11.3
+  origversion: 1.11.3-r0
+  status: outdated
+  summary: Avro, a data serialization system
+  maintainers:
+    - llnu@protonmail.ch
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: community
+  srcname: avro
+  binname: avro-dev
+  visiblename: avro-dev
+  version: 1.11.3
+  origversion: 1.11.3-r0
+  status: outdated
+  summary: Avro, a data serialization system (development files)
+  maintainers:
+    - llnu@protonmail.ch
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: community
+  srcname: avro
+  binname: libavro
+  visiblename: libavro
+  version: 1.11.3
+  origversion: 1.11.3-r0
+  status: outdated
+  summary: Avro, a data serialization system (C library)
+  maintainers:
+    - llnu@protonmail.ch
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: avro-c
+  binnames:
+    - avro-bin
+    - libavro-dev
+    - libavro24
+  visiblename: avro-c
+  version: 1.12.0
+  origversion: 1.12.0-3
+  status: outdated
+  maintainers:
+    - edmonds@debian.org
+    - harry@debian.org
+  categories:
+    - utils
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: community
+  srcname: avro
+  binname: libavrocpp
+  visiblename: libavrocpp
+  version: 1.11.3
+  origversion: 1.11.3-r0
+  status: outdated
+  summary: Avro, a data serialization system (C++ library)
+  maintainers:
+    - llnu@protonmail.ch
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: alpine_3_20
   subrepo: community
   srcname: avro
@@ -1089,6 +1280,19 @@
   licenses:
     - Apache-2.0
   vulnerable: true
+- repo: aur
+  srcname: avro-cpp
+  binname: avro-cpp
+  visiblename: avro-cpp
+  version: 1.12.0
+  origversion: 1.12.0-1
+  status: outdated
+  summary: C++ implementation of the Apache Avro data serialization system
+  maintainers:
+    - swooshycueb@aur
+  licenses:
+    - Apache
+  vulnerable: true
 - repo: alpine_3_22
   subrepo: community
   srcname: avro
@@ -1128,6 +1332,18 @@
   summary: Avro, a data serialization system (C++ library)
   maintainers:
     - llnu@protonmail.ch
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: avro-c
+  visiblename: avro-c
+  version: 1.11.3
+  origversion: null
+  status: outdated
+  summary: A C library which implements parts of the Avro Specification
+  maintainers:
+    - lblasc@znode.net
   licenses:
     - Apache-2.0
   vulnerable: true
@@ -1144,18 +1360,20 @@
   licenses:
     - Apache
   vulnerable: true
-- repo: aur
-  srcname: avro-cpp
-  binname: avro-cpp
-  visiblename: avro-cpp
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
   version: 1.12.0
-  origversion: 1.12.0-1
+  origversion: 1.12.0+dfsg-1
   status: outdated
-  summary: C++ implementation of the Apache Avro data serialization system
   maintainers:
-    - swooshycueb@aur
-  licenses:
-    - Apache
+    - team+python@tracker.debian.org
+    - afif@debian.org
+  categories:
+    - python
   vulnerable: true
 - repo: aur
   srcname: avro-tools
@@ -1170,6 +1388,21 @@
     - esemeniuc@aur
   licenses:
     - Apache
+  vulnerable: true
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.10.1
+  origversion: 1.10.1+dfsg-1
+  status: outdated
+  maintainers:
+    - debian-med-packaging@lists.alioth.debian.org
+    - afif@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
@@ -1201,21 +1434,6 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.10.1
-  origversion: 1.10.1+dfsg-1
-  status: outdated
-  maintainers:
-    - debian-med-packaging@lists.alioth.debian.org
-    - afif@debian.org
   categories:
     - misc
   vulnerable: true
@@ -1269,21 +1487,6 @@
   vulnerable: true
 - repo: debian_13
   subrepo: trixie/main
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.0
-  origversion: 1.12.0+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_13
-  subrepo: trixie/main
   srcname: avro-c
   binnames:
     - libavro-dev
@@ -1299,20 +1502,18 @@
   categories:
     - misc
   vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: avro-java
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: python-avro
   binnames:
-    - libavro-java
-    - libavro-compiler-java
-    - libavro-maven-plugin-java
-  visiblename: avro-java
-  version: 1.8.2
-  origversion: 1.8.2-1
+    - python3-avro
+  visiblename: python-avro
+  version: 1.12.0
+  origversion: 1.12.0+dfsg-1
   status: outdated
   maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
+    - team+python@tracker.debian.org
+    - afif@debian.org
   categories:
     - misc
   vulnerable: true
@@ -1464,18 +1665,35 @@
   categories:
     - misc
   vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: php-wikimedia-avro
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: avro-c
   binnames:
-    - php-wikimedia-avro
-  visiblename: php-wikimedia-avro
-  version: 1.9.0
-  origversion: 1.9.0-8.fc39
+    - libavro-dev
+    - libavro24
+    - avro-bin
+  visiblename: avro-c
+  version: 1.12.0
+  origversion: 1.12.0-3
   status: outdated
-  summary: A library for using Avro with PHP
+  maintainers:
+    - edmonds@debian.org
+    - harry@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: fedora_40
+  subrepo: updates
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.12.0
+  origversion: 1.12.0-1.fc40
+  status: outdated
+  summary: Python bindings for Apache Avro data serialization system
   licenses:
-    - ASL 2.0
+    - Apache-2.0
   categories:
     - Unspecified
   vulnerable: true
@@ -1491,21 +1709,6 @@
   summary: A library for using Avro with PHP
   licenses:
     - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_40
-  subrepo: updates
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.0
-  origversion: 1.12.0-1.fc40
-  status: outdated
-  summary: Python bindings for Apache Avro data serialization system
-  licenses:
-    - Apache-2.0
   categories:
     - Unspecified
   vulnerable: true
@@ -1614,22 +1817,17 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: kali_rolling
-  subrepo: main
-  srcname: avro-c
-  binnames:
-    - libavro-dev
-    - libavro24
-    - avro-bin
-  visiblename: avro-c
-  version: 1.12.0
-  origversion: 1.12.0-3
+- repo: nix_stable_24_05
+  srcname: avro-cpp
+  visiblename: avro-c++
+  version: 1.11.3
+  origversion: null
   status: outdated
+  summary: A C++ library which implements parts of the Avro Specification
   maintainers:
-    - edmonds@debian.org
-    - harry@debian.org
-  categories:
-    - misc
+    - rasen.dubi@gmail.com
+  licenses:
+    - Apache-2.0
   vulnerable: true
 - repo: gentoo
   srcname: dev-libs/avro-c
@@ -1673,6 +1871,23 @@
   categories:
     - dev-python
   vulnerable: true
+- repo: kali_rolling
+  subrepo: main
+  srcname: avro-c
+  binnames:
+    - libavro-dev
+    - libavro24
+    - avro-bin
+  visiblename: avro-c
+  version: 1.12.0
+  origversion: 1.12.0-3
+  status: outdated
+  maintainers:
+    - edmonds@debian.org
+    - harry@debian.org
+  categories:
+    - misc
+  vulnerable: true
 - repo: liguros_stable
   srcname: dev-python/avro
   visiblename: dev-python/avro
@@ -1686,6 +1901,18 @@
     - Apache-2.0
   categories:
     - dev-python
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: avro-tools
+  visiblename: avro-tools
+  version: 1.11.3
+  origversion: null
+  status: outdated
+  summary: Avro command-line tools and utilities
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-libs/avro-c
@@ -1768,39 +1995,10 @@
   licenses:
     - spdx:Apache-2.0
   vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: avro-c
-  binnames:
-    - libavro-dev
-    - libavro24
-    - avro-bin
-  visiblename: avro-c
-  version: 1.12.0
-  origversion: 1.12.0-3
-  status: outdated
-  maintainers:
-    - edmonds@debian.org
-    - harry@debian.org
-  categories:
-    - misc
-  vulnerable: true
 - repo: msys2_clangarm64
   srcname: mingw-w64-libavro
   binname: mingw-w64-clang-aarch64-libavro
   visiblename: mingw-w64-clang-aarch64-libavro
-  version: 1.12.0
-  origversion: 1.12.0-4
-  status: outdated
-  summary: The Apache Avro data serialization system (mingw-w64)
-  licenses:
-    - spdx:Apache-2.0
-  vulnerable: true
-- repo: msys2_mingw
-  subrepo: x86_64
-  srcname: mingw-w64-libavro
-  binname: mingw-w64-x86_64-libavro
-  visiblename: mingw-w64-x86_64-libavro
   version: 1.12.0
   origversion: 1.12.0-4
   status: outdated
@@ -1820,56 +2018,6 @@
     - spdx:Apache-2.0
   vulnerable: true
 - repo: nix_stable_24_05
-  srcname: avro-c
-  visiblename: avro-c
-  version: 1.11.3
-  origversion: null
-  status: outdated
-  summary: A C library which implements parts of the Avro Specification
-  maintainers:
-    - lblasc@znode.net
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: avro-cpp
-  visiblename: avro-c++
-  version: 1.11.3
-  origversion: null
-  status: outdated
-  summary: A C++ library which implements parts of the Avro Specification
-  maintainers:
-    - rasen.dubi@gmail.com
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: avro-tools
-  visiblename: avro-tools
-  version: 1.11.3
-  origversion: null
-  status: outdated
-  summary: Avro command-line tools and utilities
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: python312Packages.avro
-  visiblename: python3.12-avro
-  version: 1.11.3
-  origversion: null
-  status: outdated
-  summary: Python serialization and RPC framework
-  maintainers:
-    - zimbatm@zimbatm.com
-  licenses:
-    - Apache-2.0
-  categories:
-    - python312Packages
-  vulnerable: true
-- repo: nix_stable_24_05
   srcname: python311Packages.avro
   visiblename: python3.11-avro
   version: 1.11.3
@@ -1883,24 +2031,10 @@
   categories:
     - python311Packages
   vulnerable: true
-- repo: nix_stable_24_11
-  srcname: python311Packages.avro
-  visiblename: python3.11-avro
-  version: 1.12.0
-  origversion: null
-  status: outdated
-  summary: Python serialization and RPC framework
-  maintainers:
-    - zimbatm@zimbatm.com
-  licenses:
-    - Apache-2.0
-  categories:
-    - python311Packages
-  vulnerable: true
-- repo: nix_stable_24_11
+- repo: nix_stable_24_05
   srcname: python312Packages.avro
   visiblename: python3.12-avro
-  version: 1.12.0
+  version: 1.11.3
   origversion: null
   status: outdated
   summary: Python serialization and RPC framework
@@ -1936,6 +2070,34 @@
     - Apache-2.0
   vulnerable: true
 - repo: nix_stable_24_11
+  srcname: python311Packages.avro
+  visiblename: python3.11-avro
+  version: 1.12.0
+  origversion: null
+  status: outdated
+  summary: Python serialization and RPC framework
+  maintainers:
+    - zimbatm@zimbatm.com
+  licenses:
+    - Apache-2.0
+  categories:
+    - python311Packages
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: python312Packages.avro
+  visiblename: python3.12-avro
+  version: 1.12.0
+  origversion: null
+  status: outdated
+  summary: Python serialization and RPC framework
+  maintainers:
+    - zimbatm@zimbatm.com
+  licenses:
+    - Apache-2.0
+  categories:
+    - python312Packages
+  vulnerable: true
+- repo: nix_stable_24_11
   srcname: avro-cpp
   visiblename: avro-c++
   version: 1.11.3
@@ -1946,6 +2108,20 @@
     - rasen.dubi@gmail.com
   licenses:
     - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: python312Packages.avro
+  visiblename: python3.12-avro
+  version: 1.12.0
+  origversion: null
+  status: outdated
+  summary: Python serialization and RPC framework
+  maintainers:
+    - zimbatm@zimbatm.com
+  licenses:
+    - Apache-2.0
+  categories:
+    - python312Packages
   vulnerable: true
 - repo: nix_stable_25_05
   srcname: python313Packages.avro
@@ -1962,35 +2138,6 @@
     - python313Packages
   vulnerable: true
 - repo: nix_stable_25_05
-  srcname: python312Packages.avro
-  visiblename: python3.12-avro
-  version: 1.12.0
-  origversion: null
-  status: outdated
-  summary: Python serialization and RPC framework
-  maintainers:
-    - zimbatm@zimbatm.com
-  licenses:
-    - Apache-2.0
-  categories:
-    - python312Packages
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.0
-  origversion: 1.12.0+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: nix_stable_25_05
   srcname: avro-c
   visiblename: avro-c
   version: 1.12.0
@@ -2073,23 +2220,6 @@
     - me@momee.mt
   licenses:
     - Apache-2.0
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: avro-c
-  binnames:
-    - libavro-dev
-    - libavro24
-    - avro-bin
-  visiblename: avro-c
-  version: 1.12.0
-  origversion: 1.12.0-3
-  status: outdated
-  maintainers:
-    - edmonds@debian.org
-    - harry@debian.org
-  categories:
-    - misc
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
@@ -2192,77 +2322,12 @@
     - misc
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
-  srcname: avro-java
-  binnames:
-    - libavro-java
-    - libavro-compiler-java
-    - libavro-maven-plugin-java
-  visiblename: avro-java
-  version: 1.8.2
-  origversion: 1.8.2-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.10.1
-  origversion: 1.10.1+dfsg-1
-  status: outdated
-  maintainers:
-    - debian-med-packaging@lists.alioth.debian.org
-    - afif@debian.org
-  categories:
-    - python
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
+  subrepo: parrot/main
   srcname: avro-c
   binnames:
-    - avro-bin
-    - libavro-dev
-    - libavro23
-  visiblename: avro-c
-  version: 1.9.0
-  origversion: 1.9.0-1
-  status: outdated
-  maintainers:
-    - edmonds@debian.org
-  categories:
-    - utils
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: avro-java
-  binnames:
-    - libavro-compiler-java
-    - libavro-java
-    - libavro-maven-plugin-java
-  visiblename: avro-java
-  version: 1.8.2
-  origversion: 1.8.2-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-  categories:
-    - java
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: avro-c
-  binnames:
-    - avro-bin
     - libavro-dev
     - libavro24
+    - avro-bin
   visiblename: avro-c
   version: 1.12.0
   origversion: 1.12.0-3
@@ -2270,54 +2335,6 @@
   maintainers:
     - edmonds@debian.org
     - harry@debian.org
-  categories:
-    - utils
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.0
-  origversion: 1.12.0+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
-  categories:
-    - python
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: avro-java
-  binnames:
-    - libavro-compiler-java
-    - libavro-java
-    - libavro-maven-plugin-java
-  visiblename: avro-java
-  version: 1.8.2
-  origversion: 1.8.2-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-  categories:
-    - java
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: avro-c
-  binnames:
-    - libavro-dev
-    - libavro23
-    - avro-bin
-  visiblename: avro-c
-  version: 1.11.1
-  origversion: 1.11.1-1
-  status: outdated
-  maintainers:
-    - edmonds@debian.org
   categories:
     - misc
   vulnerable: true
@@ -2333,6 +2350,22 @@
   maintainers:
     - team+python@tracker.debian.org
     - afif@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: avro-c
+  binnames:
+    - libavro-dev
+    - libavro23
+    - avro-bin
+  visiblename: avro-c
+  version: 1.11.1
+  origversion: 1.11.1-1
+  status: outdated
+  maintainers:
+    - edmonds@debian.org
   categories:
     - misc
   vulnerable: true
@@ -2419,8 +2452,8 @@
   categories:
     - misc
   vulnerable: true
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
+- repo: ubuntu_25_10
+  subrepo: questing/universe
   srcname: avro-c
   binnames:
     - libavro-dev
@@ -2428,7 +2461,7 @@
     - avro-bin
   visiblename: avro-c
   version: 1.12.0
-  origversion: 1.12.0-3build1
+  origversion: 1.12.0-3
   status: outdated
   maintainers:
     - edmonds@debian.org
@@ -2473,22 +2506,6 @@
   vulnerable: true
 - repo: ubuntu_16_04
   subrepo: xenial/universe
-  srcname: python-avro
-  binnames:
-    - python-avro
-    - python3-avro
-  visiblename: python-avro
-  version: 1.8.0
-  origversion: 1.8.0+dfsg-1
-  status: outdated
-  maintainers:
-    - debian-med-packaging@lists.alioth.debian.org
-    - afif@ghraoui.name
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
   srcname: avro-java
   binnames:
     - libavro-java
@@ -2504,19 +2521,19 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
   srcname: python-avro
   binnames:
     - python-avro
     - python3-avro
   visiblename: python-avro
-  version: 1.8.2
-  origversion: 1.8.2+dfsg-1
+  version: 1.8.0
+  origversion: 1.8.0+dfsg-1
   status: outdated
   maintainers:
     - debian-med-packaging@lists.alioth.debian.org
-    - afif@debian.org
+    - afif@ghraoui.name
   categories:
     - universe/misc
   vulnerable: true
@@ -2538,6 +2555,22 @@
   vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/universe
+  srcname: python-avro
+  binnames:
+    - python-avro
+    - python3-avro
+  visiblename: python-avro
+  version: 1.8.2
+  origversion: 1.8.2+dfsg-1
+  status: outdated
+  maintainers:
+    - debian-med-packaging@lists.alioth.debian.org
+    - afif@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
   srcname: avro-java
   binnames:
     - libavro-java
@@ -2550,21 +2583,6 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.9.1
-  origversion: 1.9.1+dfsg-1
-  status: outdated
-  maintainers:
-    - debian-med-packaging@lists.alioth.debian.org
-    - afif@debian.org
   categories:
     - universe/misc
   vulnerable: true
@@ -2598,6 +2616,21 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.9.1
+  origversion: 1.9.1+dfsg-1
+  status: outdated
+  maintainers:
+    - debian-med-packaging@lists.alioth.debian.org
+    - afif@debian.org
   categories:
     - universe/misc
   vulnerable: true
@@ -2651,6 +2684,21 @@
   vulnerable: true
 - repo: ubuntu_24_04
   subrepo: noble/universe
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.11.1
+  origversion: 1.11.1+dfsg-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - afif@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble/universe
   srcname: avro-c
   binnames:
     - libavro-dev
@@ -2667,21 +2715,6 @@
   vulnerable: true
 - repo: ubuntu_24_04
   subrepo: noble/universe
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.11.1
-  origversion: 1.11.1+dfsg-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble/universe
   srcname: avro-java
   binnames:
     - libavro-java
@@ -2699,6 +2732,21 @@
   vulnerable: true
 - repo: ubuntu_25_04
   subrepo: plucky/universe
+  srcname: python-avro
+  binnames:
+    - python3-avro
+  visiblename: python-avro
+  version: 1.12.0
+  origversion: 1.12.0+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - afif@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
   srcname: avro-c
   binnames:
     - libavro-dev
@@ -2711,21 +2759,6 @@
   maintainers:
     - edmonds@debian.org
     - harry@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: python-avro
-  binnames:
-    - python3-avro
-  visiblename: python-avro
-  version: 1.12.0
-  origversion: 1.12.0+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - afif@debian.org
   categories:
     - universe/misc
   vulnerable: true
@@ -2758,23 +2791,6 @@
   maintainers:
     - team+python@tracker.debian.org
     - afif@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: avro-c
-  binnames:
-    - libavro-dev
-    - libavro24
-    - avro-bin
-  visiblename: avro-c
-  version: 1.12.0
-  origversion: 1.12.0-3
-  status: outdated
-  maintainers:
-    - edmonds@debian.org
-    - harry@debian.org
   categories:
     - universe/misc
   vulnerable: true
@@ -2826,6 +2842,23 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: avro-c
+  binnames:
+    - libavro-dev
+    - libavro24
+    - avro-bin
+  visiblename: avro-c
+  version: 1.12.0
+  origversion: 1.12.0-3build1
+  status: outdated
+  maintainers:
+    - edmonds@debian.org
+    - harry@debian.org
   categories:
     - universe/misc
   vulnerable: true
