@@ -14,15 +14,15 @@ x install avro
 
 ## Code insight
 
-Total: **227,026** lines of code across **1179** files in the top 5 languages.
+Total: **227,377** lines of code across **1182** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 98,433 | 35,837 | 19,324 | 783 |
-| CSharp | 27,972 | 10,645 | 4,212 | 229 |
+| Java | 98,503 | 35,872 | 19,334 | 784 |
+| CSharp | 27,975 | 10,653 | 4,215 | 229 |
 | C | 24,162 | 3,110 | 4,423 | 71 |
-| Cpp | 14,984 | 1,408 | 2,339 | 52 |
-| Python | 10,091 | 1,391 | 1,758 | 44 |
+| Cpp | 15,004 | 1,414 | 2,345 | 52 |
+| Python | 10,269 | 1,444 | 1,803 | 46 |
 
 ## OpenSSF Scorecard
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `release-1.12.2` (2026-08-23)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 3,317 · **Forks**: 1,801 · **Open issues**: 0 · **Contributors**: 434
+- **Stars**: 3,316 · **Forks**: 1,801 · **Open issues**: 0 · **Contributors**: 436
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 2996 · **Open PRs**: 224 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5185
+- **Releases**: 23 · **Merged PRs**: 3002 · **Open PRs**: 218 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5195
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 31 | 6 | 0 | 0 | 32 |
-| last60d | 2026-10-10 | 0 | 57 | 13 | 0 | 0 | 81 |
-| 90d | 2026-09-10 | 0 | 78 | 20 | 0 | 0 | 83 |
-| last180d | 2026-06-12 | 1 | 149 | 69 | 0 | 0 | 145 |
-| 360d | 2025-12-14 | 1 | 322 | 89 | 0 | 0 | 319 |
-| last720d | 2024-12-19 | 1 | 582 | 105 | 0 | 0 | 611 |
+| 30d | 2026-11-10 | 0 | 32 | 5 | 0 | 0 | 34 |
+| last60d | 2026-10-11 | 0 | 57 | 11 | 0 | 0 | 84 |
+| 90d | 2026-09-11 | 0 | 80 | 18 | 0 | 0 | 86 |
+| last180d | 2026-06-13 | 1 | 155 | 63 | 0 | 0 | 155 |
+| 360d | 2025-12-15 | 1 | 328 | 83 | 0 | 0 | 329 |
+| last720d | 2024-12-20 | 1 | 588 | 99 | 0 | 0 | 620 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for avro lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:48:21Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:56:36Z._
