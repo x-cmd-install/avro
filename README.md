@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,317 · **Forks**: 1,798 · **Open issues**: 0 · **Contributors**: 437
+- **Stars**: 3,318 · **Forks**: 1,798 · **Open issues**: 0 · **Contributors**: 437
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 30 | 5 | 0 | 0 | 35 |
-| last60d | 2026-10-16 | 0 | 65 | 8 | 0 | 0 | 93 |
-| 90d | 2026-09-16 | 0 | 86 | 18 | 0 | 0 | 96 |
-| last180d | 2026-06-18 | 1 | 158 | 63 | 0 | 0 | 162 |
-| 360d | 2025-12-20 | 1 | 335 | 83 | 0 | 0 | 328 |
-| last720d | 2024-12-25 | 1 | 595 | 99 | 0 | 0 | 626 |
+| 30d | 2026-11-17 | 0 | 29 | 4 | 0 | 0 | 35 |
+| last60d | 2026-10-18 | 0 | 61 | 7 | 0 | 0 | 93 |
+| 90d | 2026-09-18 | 0 | 85 | 18 | 0 | 0 | 96 |
+| last180d | 2026-06-20 | 1 | 157 | 62 | 0 | 0 | 162 |
+| 360d | 2025-12-22 | 1 | 330 | 83 | 0 | 0 | 328 |
+| last720d | 2024-12-27 | 1 | 593 | 98 | 0 | 0 | 626 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for avro lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:43:03Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:59:02Z._
