@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 3012 · **Open PRs**: 218 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5205
+- **Releases**: 23 · **Merged PRs**: 3012 · **Open PRs**: 220 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5205
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 29 | 3 | 0 | 0 | 35 |
-| last60d | 2026-10-19 | 0 | 61 | 7 | 0 | 0 | 93 |
-| 90d | 2026-09-19 | 0 | 85 | 18 | 0 | 0 | 96 |
-| last180d | 2026-06-21 | 1 | 154 | 61 | 0 | 0 | 162 |
-| 360d | 2025-12-23 | 1 | 330 | 83 | 0 | 0 | 328 |
-| last720d | 2024-12-28 | 1 | 593 | 98 | 0 | 0 | 626 |
+| 30d | 2026-11-19 | 0 | 29 | 5 | 0 | 0 | 35 |
+| last60d | 2026-10-20 | 0 | 61 | 9 | 0 | 0 | 93 |
+| 90d | 2026-09-20 | 0 | 81 | 20 | 0 | 0 | 96 |
+| last180d | 2026-06-22 | 1 | 154 | 63 | 0 | 0 | 162 |
+| 360d | 2025-12-24 | 1 | 330 | 85 | 0 | 0 | 328 |
+| last720d | 2024-12-29 | 1 | 591 | 100 | 0 | 0 | 626 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for avro lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:08:12Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:00:33Z._
